@@ -862,8 +862,8 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
-  vite-prerender-plugin@0.5.14:
-    resolution: {integrity: sha512-X2w9AS1OhwEUec9HSryGAmEnEQJGhW6eFoiCVJv8BfOTVpM8SOjk75cEw/IC28APDHZudeIRbP8Sp7wfABq+Aw==}
+  vite-prerender-plugin@0.5.15:
+    resolution: {integrity: sha512-PpYg+jr4MRFD3SEcY5ei7HFPsLscwoEuR10kg8VBuJzUlVidPY53GINlc5erPukI7+cE4QL6RcT6Z9kSGS8t3w==}
     peerDependencies:
       vite: 5.x || 6.x || 7.x || 8.x
 
@@ -1080,7 +1080,7 @@ snapshots:
       magic-string: 0.30.21
       picocolors: 1.1.1
       vite: 8.4.1(@types/node@26.6.11)
-      vite-prerender-plugin: 0.5.14(vite@8.4.1(@types/node@26.6.11))
+      vite-prerender-plugin: 0.5.15(vite@8.4.1(@types/node@26.6.11))
       zimmerframe: 1.1.5
     transitivePeerDependencies:
       - preact
@@ -1478,7 +1478,7 @@ snapshots:
       escalade: 3.2.0
       picocolors: 1.1.1
 
-  vite-prerender-plugin@0.5.14(vite@8.4.1(@types/node@26.6.11)):
+  vite-prerender-plugin@0.5.15(vite@8.4.1(@types/node@26.6.11)):
     dependencies:
       kolorist: 1.8.0
       magic-string: 0.30.21
